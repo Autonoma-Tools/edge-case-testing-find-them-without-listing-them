@@ -1,0 +1,20 @@
+{
+    "name": "edge-case-testing-find-them-without-listing-them",
+    "version": "0.1.0",
+    "private": true,
+    "license": "MIT",
+    "description": "Companion code for 'Edge Case Testing: Find Them Without Listing Them' (Autonoma blog).",
+    "scripts": {
+        "test": "vitest run",
+        "test:unit": "vitest run",
+        "test:e2e": "playwright test",
+        "test:e2e:install": "playwright install"
+    },
+    "devDependencies": {
+        "@playwright/test": "^1.47.0",
+        "@types/node": "^20.14.0",
+        "glob": "^10.4.5",
+        "typescript": "^5.5.4",
+        "vitest": "^2.1.0"
+    }
+}

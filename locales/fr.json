@@ -1,0 +1,17 @@
+{
+    "checkout": {
+        "title": "Paiement",
+        "shipping": {
+            "estimate": "Frais de livraison estimés",
+            "free_over": "Livraison gratuite à partir de 50 $"
+        },
+        "payment": {
+            "card": "Carte",
+            "submit": "Passer la commande"
+        }
+    },
+    "cart": {
+        "title": "Votre panier",
+        "empty": "Votre panier est vide"
+    }
+}
